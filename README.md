@@ -78,7 +78,7 @@
 - `.NP3`（Flexible Color `0310`）并非任意 3D LUT 容器，而是由 17 点三次样条亮度曲线、全局饱和度、8 色混合器与三段色彩分级组成的参数配置；本工具基于尼康工坊渲染引擎逐项实测标定的物理模型与双专家残差网络进行感知拟合。
 - 支持 `sRGB`、`Rec.709`、`Nikon N-Log`、`Fujifilm F-Log / F-Log2 / F-Log2 C` 及自定义前置 Log 转换表输入。
 - 本项目使用并遵守以下 **MIT 许可**开源项目（完整许可文本亦保留于 `LUT-to-NP3.html` 内的 `#third-party-license` 区块）：
-  - [`nikon-flexible-color-picture-control`](https://github.com/tomikawa/nikon-flexible-color-picture-control) — Copyright (c) 2025 TOMIKAWA Sotaro (**MIT**)，用于 `.NP3` 二进制序列化与校验。
+  - [`nikon-flexible-color-picture-control`](https://github.com/ssssota/nikon-flexible-color-picture-control) — Copyright (c) 2025 TOMIKAWA Sotaro (**MIT**)，用于 `.NP3` 二进制序列化与校验。
   - [`spectral_film_lut`](https://github.com/JanLohse/spectral_film_lut) — Copyright (c) Jan Lohse (**MIT**)，电影胶片与印片光谱模型预设来源。
   - [`GRKit`](https://github.com/ahonn/GRKit) — Copyright (c) ahonn (**MIT**)，GRKit 同源胶片配方来源。
   - [`t3mujinpack`](https://github.com/t3mujinpack/t3mujinpack) — Copyright (c) João Almeida (**MIT**)，经典胶卷 HaldCLUT 来源。
@@ -135,7 +135,7 @@ To respect vendor licensing terms, proprietary Fujifilm and Ricoh LUT files are 
 - `.NP3` (Flexible Color `0310`) is a parametric Picture Control consisting of a 17-point natural cubic spline tone curve, global saturation, an 8-hue Color Blender, and 3-zone Color Grading. This tool fits looks perceptually using a physics-based forward model and a dual-expert residual MLP calibrated directly against Nikon NX Studio's rendering engine.
 - Supports `sRGB`, `Rec.709`, `Nikon N-Log`, `Fujifilm F-Log / F-Log2 / F-Log2 C`, and custom Pre-LUT Log transforms.
 - **Open-Source Attributions (MIT License)** — full license texts are also embedded inside `LUT-to-NP3.html` (`#third-party-license`):
-  - [`nikon-flexible-color-picture-control`](https://github.com/tomikawa/nikon-flexible-color-picture-control) — Copyright (c) 2025 TOMIKAWA Sotaro (**MIT**) — `.NP3` binary serialization.
+  - [`nikon-flexible-color-picture-control`](https://github.com/ssssota/nikon-flexible-color-picture-control) — Copyright (c) 2025 TOMIKAWA Sotaro (**MIT**) — `.NP3` binary serialization.
   - [`spectral_film_lut`](https://github.com/JanLohse/spectral_film_lut) — Copyright (c) Jan Lohse (**MIT**) — Cinema & print film LUTs.
   - [`GRKit`](https://github.com/ahonn/GRKit) — Copyright (c) ahonn (**MIT**) — GRKit film recipes.
   - [`t3mujinpack`](https://github.com/t3mujinpack/t3mujinpack) — Copyright (c) João Almeida (**MIT**) — Classic film stock HaldCLUTs.
